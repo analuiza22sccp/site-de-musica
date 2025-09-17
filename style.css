@@ -1,0 +1,28 @@
+body{
+    background-color: rgb(0, 0, 0);
+}
+h2{
+    color: aliceblue;
+}
+.jb{
+    background-color: rgba(108, 0, 158, 0.753);
+    border-radius: 70px;
+    margin: 20px;
+    padding: 70px;
+    display: inline-block;
+    width: 250px;
+
+} 
+h1{
+    color: aliceblue;
+    text-align: center;
+    
+}
+.fim{
+    color: bisque;
+    text-align: center;
+}
+.aa{
+    color: aliceblue;
+    text-align: center;
+}
